@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню | Lakeside Coffee</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header header-solid">
+        <nav class="nav">
+            <a href="index.html" class="logo">Lakeside Coffee</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="menu.html" class="active">Меню</a></li>
+                <li><a href="index.html#about">Про нас</a></li>
+                <li><a href="index.html#contact">Контакти</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="cart-btn" aria-label="Кошик">
+                    🛒
+                    <span class="cart-count"></span>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="menu-page">
+        <section class="menu-hero">
+            <h1>Наше меню</h1>
+            <p>Обирайте улюблені напої та ласощі на озері ☕🌊</p>
+        </section>
+
+        <section class="menu-content">
+            <div class="container">
+                <nav class="menu-tabs">
+                    <button class="tab-btn active" data-category="coffee">Кава</button>
+                    <button class="tab-btn" data-category="tea">Чай</button>
+                    <button class="tab-btn" data-category="desserts">Десерти</button>
+                    <button class="tab-btn" data-category="food">Їжа</button>
+                </nav>
+
+                <!-- Кава -->
+                <div class="menu-category active" id="coffee">
+                    <h2>Кава</h2>
+                    <div class="menu-grid">
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>☕</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Еспресо</h3>
+                                    <span class="price">45 ₴</span>
+                                </div>
+                                <p>Класичний італійський еспресо з насиченим смаком</p>
+                                <span class="volume">30 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>☕</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Американо</h3>
+                                    <span class="price">55 ₴</span>
+                                </div>
+                                <p>Еспресо з гарячою водою для м'якшого смаку</p>
+                                <span class="volume">200 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>☕</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Капучіно</h3>
+                                    <span class="price">75 ₴</span>
+                                </div>
+                                <p>Еспресо з ніжною молочною пінкою</p>
+                                <span class="volume">250 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>���</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Латте</h3>
+                                    <span class="price">80 ₴</span>
+                                </div>
+                                <p>Ніжний напій з великою кількістю молока</p>
+                                <span class="volume">300 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>☕</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Флет Вайт</h3>
+                                    <span class="price">85 ₴</span>
+                                </div>
+                                <p>Подвійний еспресо з оксамитовим молоком</p>
+                                <span class="volume">180 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>☕</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Раф</h3>
+                                    <span class="price">95 ₴</span>
+                                </div>
+                                <p>Авторський напій з вершками та ванільним цукром</p>
+                                <span class="volume">300 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🧊</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Айс Латте</h3>
+                                    <span class="price">90 ₴</span>
+                                </div>
+                                <p>Холодний латте з льодом — ідеальний влітку</p>
+                                <span class="volume">350 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>☕</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Мокачіно</h3>
+                                    <span class="price">95 ₴</span>
+                                </div>
+                                <p>Кава з шоколадом та молоком для ласунів</p>
+                                <span class="volume">300 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Чай -->
+                <div class="menu-category" id="tea">
+                    <h2>Чай</h2>
+                    <div class="menu-grid">
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🍵</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Чорний чай</h3>
+                                    <span class="price">50 ₴</span>
+                                </div>
+                                <p>Класичний цейлонський чай преміум якості</p>
+                                <span class="volume">400 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🍵</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Зелений чай</h3>
+                                    <span class="price">55 ₴</span>
+                                </div>
+                                <p>Ніжний китайський зелений чай</p>
+                                <span class="volume">400 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🫖</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Чай з обліпихою</h3>
+                                    <span class="price">75 ₴</span>
+                                </div>
+                                <p>Вітамінний чай з обліпихою та медом</p>
+                                <span class="volume">400 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🫖</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Імбирний чай</h3>
+                                    <span class="price">70 ₴</span>
+                                </div>
+                                <p>Зігріваючий чай з імбиром, лимоном та медом</p>
+                                <span class="volume">400 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🍵</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Матча латте</h3>
+                                    <span class="price">95 ₴</span>
+                                </div>
+                                <p>Японський зелений чай матча з молоком</p>
+                                <span class="volume">300 мл</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Десерти -->
+                <div class="menu-category" id="desserts">
+                    <h2>Десерти</h2>
+                    <div class="menu-grid">
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🥐</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Круасан</h3>
+                                    <span class="price">55 ₴</span>
+                                </div>
+                                <p>Свіжий масляний круасан власної випічки</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🥐</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Круасан з шоколадом</h3>
+                                    <span class="price">70 ₴</span>
+                                </div>
+                                <p>Круасан з бельгійським шоколадом</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🍰</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Чізкейк</h3>
+                                    <span class="price">120 ₴</span>
+                                </div>
+                                <p>Класичний нью-йоркський чізкейк</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>��</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Тірамісу</h3>
+                                    <span class="price">130 ₴</span>
+                                </div>
+                                <p>Італійський десерт з маскарпоне та кавою</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🧁</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Капкейк</h3>
+                                    <span class="price">75 ₴</span>
+                                </div>
+                                <p>Шоколадний або ванільний капкейк</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🍪</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Печиво</h3>
+                                    <span class="price">45 ₴</span>
+                                </div>
+                                <p>Домашнє печиво з шоколадними краплями</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Їжа -->
+                <div class="menu-category" id="food">
+                    <h2>Їжа</h2>
+                    <div class="menu-grid">
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🥪</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Сендвіч з куркою</h3>
+                                    <span class="price">130 ₴</span>
+                                </div>
+                                <p>Куряче філе, салат, томати, соус</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🥪</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Сендвіч з лососем</h3>
+                                    <span class="price">165 ₴</span>
+                                </div>
+                                <p>Копчений лосось, крем-сир, авокадо</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🥗</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Салат Цезар</h3>
+                                    <span class="price">155 ₴</span>
+                                </div>
+                                <p>Класичний салат з курятиною та пармезаном</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🍳</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Сніданок «Класичний»</h3>
+                                    <span class="price">180 ₴</span>
+                                </div>
+                                <p>Яєчня, бекон, тості, овочі</p>
+                                <span class="volume">до 12:00</span>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🥞</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Панкейки</h3>
+                                    <span class="price">140 ₴</span>
+                                </div>
+                                <p>Пухкі панкейки з кленовим сиропом та ягодами</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+
+                        <article class="menu-item">
+                            <div class="menu-item-image"><span>🥣</span></div>
+                            <div class="menu-item-info">
+                                <div class="menu-item-header">
+                                    <h3>Гранола з йогуртом</h3>
+                                    <span class="price">110 ₴</span>
+                                </div>
+                                <p>Домашня гранола, грецький йогурт, мед</p>
+                                <button class="add-to-cart-btn">+ До кошика</button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Lakeside Coffee. Всі права захищені.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">📸</a>
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Telegram">✈️</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-overlay"></div>
+    <div class="cart-modal">
+        <div class="cart-modal-content">
+            <button class="close-cart-btn">✕</button>
+            <h2>Ваш кошик</h2>
+            <div class="cart-items"></div>
+            <div class="cart-summary">
+                <div class="cart-total-row">
+                    <span>Всього:</span>
+                    <span class="cart-total">0 ₴</span>
+                </div>
+                <button class="checkout-btn btn btn-primary">Оформити замовлення</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
