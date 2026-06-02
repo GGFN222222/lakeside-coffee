@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakeside Coffee | Кав'ярня на озері</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <a href="index.html" class="logo">Lakeside Coffee</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Головна</a></li>
+                <li><a href="menu.html">Меню</a></li>
+                <li><a href="#about">Про нас</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="cart-btn" aria-label="Кошик">
+                    🛒
+                    <span class="cart-count"></span>
+                </button>
+                <button class="mobile-menu-btn" aria-label="Меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Озеро. Природа. Кава.</h1>
+                <p>Насолоджуйтеся найкращою кавою з видом на озеро та чистим повітрям</p>
+                <a href="menu.html" class="btn btn-primary">Переглянути меню</a>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <div class="feature-card">
+                    <div class="feature-icon">☕</div>
+                    <h3>Преміум кава</h3>
+                    <p>Обсмажуємо зерно щотижня для найкращого смаку</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌊</div>
+                    <h3>Терраса на озері</h3>
+                    <p>Унікальний вид на воду та природу в будь-яку пору року</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🥐</div>
+                    <h3>Домашня випічка</h3>
+                    <p>Круасани та десерти власного приготування</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Затишна атмосфера</h3>
+                    <p>Ідеальне місце для роботи, зустрічей та відпочинку</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <h2>Про нашу кав'ярню</h2>
+                    <p>«Lakeside Coffee» — це місце, де кожна чашка кави готується з любов'ю на березі озера. Ми працюємо з 2020 року і за цей час стали улюбленим місцем для сотень відвідувачів.</p>
+                    <p>Наші барісти — справжні майстри своєї справи, які постійно вдосконалюють свої навички та створюють нові авторські напої. Гарантуємо найкращу якість кави та сервісу.</p>
+                    <p>Приходьте до нас, щоб насолодитися магією озерної природи з чашкою ароматної кави ☕🌊</p>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <span>🌊 Вид на озеро</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Завітайте до нас</h2>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <strong>📍 Адреса</strong>
+                            <p>Набережна озера, 15, Україна</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>🕐 Години роботи</strong>
+                            <p>Пн-Пт: 8:00 - 22:00<br>Сб-Нд: 9:00 - 23:00</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>📞 Телефон</strong>
+                            <p>+380 50 123 45 67</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>✉️ Email</strong>
+                            <p>info@lakesidecoffee.ua</p>
+                        </div>
+                    </div>
+                    <div class="map-placeholder">
+                        <span>🗺️ Карта озера</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Lakeside Coffee. Всі права захищені.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram">📸</a>
+                <a href="#" aria-label="Facebook">📘</a>
+                <a href="#" aria-label="Telegram">✈️</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-overlay"></div>
+    <div class="cart-modal">
+        <div class="cart-modal-content">
+            <button class="close-cart-btn">✕</button>
+            <h2>Ваш кошик</h2>
+            <div class="cart-items"></div>
+            <div class="cart-summary">
+                <div class="cart-total-row">
+                    <span>Всього:</span>
+                    <span class="cart-total">0 ₴</span>
+                </div>
+                <button class="checkout-btn btn btn-primary">Оформити замовлення</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification-container"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
